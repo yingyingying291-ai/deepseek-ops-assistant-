@@ -32,3 +32,9 @@ Python / Streamlit / DeepSeek API
 
 
 
+## 界面预览
+![界面截图](screenshot.png)
+
+
+
+
