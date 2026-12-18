@@ -37,4 +37,12 @@ Python / Streamlit / DeepSeek API
 
 
 
+## 开发记录
+- 解决 Windows 环境下 pip 安装失败问题，改用国内镜像源
+- 使用 .streamlit/secrets.toml 管理 API 密钥，通过 .gitignore 排除，避免凭证泄露
+- 通过 st.session_state 实现多轮对话上下文管理
+
+
+
+
 
