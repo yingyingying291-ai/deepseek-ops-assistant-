@@ -45,6 +45,6 @@ Python / Streamlit / DeepSeek API
 
 
 ## 在线演示
-[点击体验](https://你的链接.streamlit.app)
+[点击体验](https://deepseek-ops.streamlit.app)
 
 
